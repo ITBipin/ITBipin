@@ -3,14 +3,15 @@
 
 Email Me 👉 ✉️ **biharibipinithelp@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** ....
-- 🌱 **I’m currently learning:** AI/ML 
-- 👯 **I’m looking to collaborate on:** .....
-- 🤔 **I’m looking for help with:** ....
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** biharibipinithelp@gmail.com
+- 🔭 **I’m currently working on:** Full Stack Development using .NET, React, Angular, Microservices & Azure.
+- 🌱 **I’m currently learning:** AI/ML, Generative AI, LLMs, RAG & Azure OpenAI.
+- 👯 **I’m looking to collaborate on:** Open-source projects, AI-powered applications & innovative tech solutions.
+- 🤔 **I’m looking for help with:** Exploring AI/ML, System Design & building scalable applications.
+- 💬 **Ask me about:** C#, .NET, ASP.NET Core, Web API, Angular, React, Microservices, Azure & AI Integration.
+- 🌐 **Portfolio:** [it-bipin-github-io.vercel.app](https://it-bipin-github-io.vercel.app/)
+- 📫 **How to reach me:** [biharibipinithelp@gmail.com](mailto:biharibipinithelp@gmail.com)
 - 😄 **Pronouns:** Bipin Sir
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+- ⚡ **Fun fact:** I Love Tech, and Tech Loves Me! ❤️
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/bipin-bihari-linkdin/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:biharibipinithelp@gmail.com) 
