@@ -1,20 +1,21 @@
 # 💫 Hi 👋, I'm Bipin Bihari
-**A passionate Dot Net Engineer || Angular / React Engineer || Cloud Engineer || DevOps Engineer **
 
-Email Me 👉 ✉️ **biharibipinithelp@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+**Passionate Full Stack .NET Engineer | Angular & React Developer | Cloud & DevOps Enthusiast**
+
+📧 Email me at 👉 **[biharibipinithelp@gmail.com](mailto:biharibipinithelp@gmail.com)** for collaboration, projects, or anything tech-related! 😊
 
 - 🔭 **I’m currently working on:** Full Stack Development using .NET, React, Angular, Microservices & Azure.
 - 🌱 **I’m currently learning:** AI/ML, Generative AI, LLMs, RAG & Azure OpenAI.
 - 👯 **I’m looking to collaborate on:** Open-source projects, AI-powered applications & innovative tech solutions.
 - 🤔 **I’m looking for help with:** Exploring AI/ML, System Design & building scalable applications.
 - 💬 **Ask me about:** C#, .NET, ASP.NET Core, Web API, Angular, React, Microservices, Azure & AI Integration.
-- 🌐 **Portfolio:** [it-bipin-github-io.vercel.app](https://it-bipin-github-io.vercel.app/)
+- 🌐 **Portfolio:** [Visit My Portfolio](https://it-bipin-github-io.vercel.app/)
 - 📫 **How to reach me:** [biharibipinithelp@gmail.com](mailto:biharibipinithelp@gmail.com)
-- 😄 **Pronouns:** Bipin Sir
+- 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** I Love Tech, and Tech Loves Me! ❤️
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/bipin-bihari-linkdin/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:biharibipinithelp@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bipin-bihari-linkdin/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:biharibipinithelp@gmail.com) 
 
 <!-- Snake Game Repo View -->
 
